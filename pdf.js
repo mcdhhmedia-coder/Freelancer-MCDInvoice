@@ -525,5 +525,16 @@ function downloadPDF() {
 document.addEventListener("DOMContentLoaded", () => {
     document
         .getElementById("downloadPdfBtn")
-        ?.addEventListener("click", downloadPDF);
+        ?.addEventListener("click", () => {
+
+            const confirmed = window.confirm(
+                "Have you entered the form before export? " +
+                "Otherwise, the PDF is blank, and there is no automatic calculation."
+            );
+
+            if (confirmed) {
+                downloadPDF();
+            }
+
+        });
 });
