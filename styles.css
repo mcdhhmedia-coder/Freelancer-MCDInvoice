@@ -222,6 +222,19 @@ input[type="number"] {
 }
 
 /* =========================
+   INPUT TEXT WIDTH LIMIT
+========================= */
+
+input {
+    box-sizing: border-box;
+    max-width: 100%;
+    min-width: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: clip;
+}
+
+/* =========================
    Print
 ========================= */
 @media print {
